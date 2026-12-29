@@ -63,4 +63,4 @@ require (
 	lukechampine.com/blake3 v1.5.3 // indirect
 )
 
-replace github.com/xtls/xray-core => github.com/4inluv/xray-core v0.0.0-20261229030528-5f203c5ff754
+replace github.com/xtls/xray-core => github.com/4inluv/xray-core v0.0.0-20261229164935-f4dad4fbaf30

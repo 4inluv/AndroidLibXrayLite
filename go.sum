@@ -1,5 +1,5 @@
-github.com/4inluv/xray-core v0.0.0-20261229030528-5f203c5ff754 h1:zhyRAcoRNuywwNn1YD66WiNEJKwl0QPhQMvPD4iEsmE=
-github.com/4inluv/xray-core v0.0.0-20261229030528-5f203c5ff754/go.mod h1:M8dtqV2wkn5OzlijR3HPCAk0Dvd0tFdv3oUOC6CqbDA=
+github.com/4inluv/xray-core v0.0.0-20261229164935-f4dad4fbaf30 h1:E8bCeIYxvg9TPJZy5Mbk/TZ3+e94BiCGD88MJFcAIg4=
+github.com/4inluv/xray-core v0.0.0-20261229164935-f4dad4fbaf30/go.mod h1:M8dtqV2wkn5OzlijR3HPCAk0Dvd0tFdv3oUOC6CqbDA=
 github.com/andybalholm/brotli v1.2.3 h1:8H1qwOkl2LPfjf3YezB90JnCliZb6SInJ/OJkEbA5NQ=
 github.com/andybalholm/brotli v1.2.3/go.mod h1:rzTDkvFWvIrjDXZHkuS16NPggd91W3kUSvPlQ1pLaKY=
 github.com/apernet/quic-go v0.63.1-0.20261004180939-a10df75c260c h1:cxK8qTA0YCsj68A7zLYDCfPgMTOyt3ePkHh+oXEmYU0=
